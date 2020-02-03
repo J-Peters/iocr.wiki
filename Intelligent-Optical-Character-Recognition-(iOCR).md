@@ -4,6 +4,6 @@ In general, classic OCR processing aims to read and output the full text from al
 
 For the extraction of the desired data, machine learning is used in the iOCR processing, for considering position, context, size and font characteristics of the relevant text in addition to character recognition.
 
-As an example, the iOCR reading of an address from a scanned text document can be given (as a jpg or png file) - i.e. street, house number, postal code and city.
+As an example, the iOCR reading of an address from a scanned text document (as a jpg or png file) can be given - i.e. street, house number, postal code and city.
 
 Intelligent_OCR
